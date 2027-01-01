@@ -33,7 +33,7 @@
 
   async function shareApp(app, statusEl) {
     const shareUrl = makeShareUrl(app);
-    const shareData = { title: `${app.name} — GETMODSHAFIQ`, text: `Check out ${app.name} on GETMODSHAFIQ`, url: shareUrl };
+    const shareData = { title: `${app.name} — GMS MOD APK`, text: `Check out ${app.name} on GMS MOD APK`, url: shareUrl };
     try {
       if (navigator.share) {
         await navigator.share(shareData);
